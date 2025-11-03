@@ -1,0 +1,742 @@
+employee_id;full_name;position;hire_date;store_id
+1;Baydu Duran;Satış Temsilcisi;2020-11-15;1
+2;Yılma Karadeniz;Müdür;2021-11-20;1
+3;Beyler Şama;Kasiyer;2020-08-23;1
+4;Peren Akçay;Müdür;2023-02-23;1
+5;Yayak Gül;Müdür;2021-07-08;1
+6;İslime Sezer;Müdür;2024-03-24;1
+7;Uluman Soylu;Satış Temsilcisi;2022-07-30;1
+8;Ayçan Yüksel;Kasiyer;2020-09-27;1
+9;Müğber Kısakürek;Satış Temsilcisi;2021-01-16;1
+10;Nurullah Dumanlı;Satış Temsilcisi;2024-04-15;1
+11;Afife Şafak;Müdür;2022-11-23;2
+12;Saire Çamurcuoğlu;Satış Temsilcisi;2023-07-04;2
+13;Muarra Karadeniz;Satış Temsilcisi;2022-03-31;2
+14;Eral Şener;Satış Temsilcisi;2021-06-13;2
+15;Abdulsemet Çetin;Satış Temsilcisi;2021-02-09;2
+16;İncifir Arsoy;Kasiyer;2021-10-22;3
+17;Örfiye Manço;Kasiyer;2022-06-29;3
+18;Ünsever Alemdar;Satış Temsilcisi;2024-04-06;3
+19;Yigit Eraslan;Satış Temsilcisi;2021-02-18;3
+20;Merzuk Gül;Satış Temsilcisi;2020-08-25;3
+21;Alaeddin Hançer;Satış Temsilcisi;2021-03-19;4
+22;Koncagül Bilge;Satış Temsilcisi;2021-03-06;4
+23;Durgadin Yıldırım;Kasiyer;2020-02-20;4
+24;İzel Gül;Müdür;2021-02-25;4
+25;Şendoğan Yılmaz;Müdür;2021-08-20;4
+26;Şafii Soylu;Satış Temsilcisi;2020-04-27;4
+27;Efser Seven;Satış Temsilcisi;2021-09-21;4
+28;Necva Gülen;Kasiyer;2021-08-20;4
+29;Süner Bilgin;Müdür;2021-02-01;4
+30;Möhsim Gülen;Kasiyer;2023-02-17;4
+31;Görsev Zorlu;Kasiyer;2022-07-02;5
+32;Adila Sezer;Kasiyer;2021-03-16;5
+33;Mutasım Ülker;Satış Temsilcisi;2022-11-29;5
+34;Kutay Sezer;Müdür;2024-02-03;5
+35;Ümmet Ertaş;Satış Temsilcisi;2020-10-05;5
+36;Yurtseven Şener;Müdür;2023-03-19;5
+37;Sonnur Akçay;Satış Temsilcisi;2024-11-01;5
+38;Çelikyürek Ergül;Satış Temsilcisi;2020-09-09;6
+39;Ulutay Manço;Satış Temsilcisi;2022-08-02;6
+40;Serda Bilge;Kasiyer;2023-09-01;6
+41;Çoğay Arsoy;Müdür;2020-06-05;6
+42;Sevcan Gülen;Kasiyer;2023-08-28;6
+43;Ticen Durmuş;Satış Temsilcisi;2022-07-30;6
+44;Firdevis Erdoğan;Satış Temsilcisi;2021-04-05;7
+45;Şerman Ertaş;Kasiyer;2020-01-30;7
+46;Sanavber Şensoy;Kasiyer;2021-09-02;7
+47;Çelikkan Akar;Müdür;2024-02-09;7
+48;Hindal Şama;Satış Temsilcisi;2023-07-08;7
+49;İmge Gül;Kasiyer;2022-04-07;7
+50;Erbay Akça;Satış Temsilcisi;2020-11-14;8
+51;Koldan Zorlu;Kasiyer;2020-12-22;8
+52;Rahmet Güçlü;Satış Temsilcisi;2022-01-28;8
+53;Özdoğdu Şensoy;Kasiyer;2024-04-25;8
+54;Merim Yüksel;Satış Temsilcisi;2020-02-11;8
+55;Saygın Yıldırım;Müdür;2024-07-14;8
+56;İdiris Manço;Müdür;2023-11-29;9
+57;Permun Duran;Kasiyer;2020-12-11;9
+58;Akgöl Akar;Müdür;2024-01-03;9
+59;Kader Manço;Satış Temsilcisi;2020-11-07;9
+60;Züfer Soylu;Kasiyer;2024-11-13;9
+61;Semat Seven;Satış Temsilcisi;2023-01-27;9
+62;Serda Arslan;Satış Temsilcisi;2024-07-02;9
+63;Koşukhan Öcalan;Satış Temsilcisi;2023-11-08;9
+64;Cannur Şener;Kasiyer;2024-07-16;9
+65;Melihcan Güçlü;Müdür;2023-09-18;9
+66;Vahittin Erdoğan;Kasiyer;2022-02-05;10
+67;Piran Duran;Müdür;2022-08-23;10
+68;Hami İnönü;Satış Temsilcisi;2022-07-14;10
+69;Alışık Gül;Kasiyer;2023-03-17;10
+70;Aynımah Karadeniz;Satış Temsilcisi;2023-04-13;10
+71;Okanay Akçay;Satış Temsilcisi;2021-12-11;11
+72;Ağbegim Arslan;Müdür;2024-10-31;11
+73;Merdi Ergül;Satış Temsilcisi;2020-03-01;11
+74;Kösemen Alemdar;Kasiyer;2023-12-22;11
+75;Ceyhun Arsoy;Satış Temsilcisi;2022-11-26;11
+76;Batırhan Çorlu;Satış Temsilcisi;2024-05-12;11
+77;Baba Akgündüz;Satış Temsilcisi;2023-03-27;11
+78;Ergün Akçay;Kasiyer;2020-05-17;11
+79;Saydam Ergül;Kasiyer;2021-09-23;11
+80;Yalın Mansız;Satış Temsilcisi;2021-03-16;11
+81;Yosma Mansız;Kasiyer;2020-11-02;12
+82;Üstün Şensoy;Kasiyer;2021-02-22;12
+83;Ökkaş Durmuş;Satış Temsilcisi;2021-03-12;12
+84;Akçabay İnönü;Kasiyer;2021-09-23;12
+85;Anka Bilir;Satış Temsilcisi;2021-06-26;12
+86;Güldam Çorlu;Müdür;2020-06-12;12
+87;Belgizar Zorlu;Satış Temsilcisi;2022-03-14;12
+88;Cannur Ülker;Kasiyer;2021-09-11;12
+89;Cevheri Korutürk;Satış Temsilcisi;2021-03-02;12
+90;Seydo Demir;Kasiyer;2021-01-17;12
+91;Borahan Akar;Satış Temsilcisi;2024-06-03;13
+92;Çerçi Ülker;Müdür;2020-02-19;13
+93;İrfan Şama;Satış Temsilcisi;2021-07-12;13
+94;Sittik Yılmaz;Satış Temsilcisi;2021-05-26;13
+95;Kader Türk;Müdür;2020-11-14;13
+96;Enes Alemdar;Satış Temsilcisi;2020-02-19;13
+97;Şüküfe Soylu;Müdür;2021-11-02;13
+98;Karaer Aslan;Satış Temsilcisi;2023-04-01;13
+99;Gülçe Zorlu;Satış Temsilcisi;2020-07-03;13
+100;Sadittin Ergül;Satış Temsilcisi;2024-04-16;14
+101;Berki Bilir;Satış Temsilcisi;2024-12-14;14
+102;Hacile Yüksel;Kasiyer;2022-07-12;14
+103;Soykut İnönü;Kasiyer;2020-11-04;14
+104;Mucahit Ülker;Satış Temsilcisi;2023-10-21;14
+105;Nurser Çorlu;Satış Temsilcisi;2022-04-20;15
+106;Ünal Bilgin;Satış Temsilcisi;2024-01-11;15
+107;Zelha Kısakürek;Satış Temsilcisi;2023-07-08;15
+108;Öncel Sezgin;Kasiyer;2021-08-16;15
+109;Kandef Aksu;Satış Temsilcisi;2023-05-07;15
+110;Almus Türk;Satış Temsilcisi;2023-11-04;15
+111;Emine. Akdeniz;Kasiyer;2020-01-01;15
+112;Nazimet Ertaş;Müdür;2021-01-12;15
+113;Alanalp Mansız;Satış Temsilcisi;2023-12-11;15
+114;Zeyno Alemdar;Müdür;2023-12-05;16
+115;Dilcan Alemdar;Kasiyer;2023-06-16;16
+116;Aral Erdoğan;Satış Temsilcisi;2021-07-22;16
+117;Şükri Kısakürek;Satış Temsilcisi;2024-02-01;16
+118;Abdülcemal Eraslan;Kasiyer;2020-12-03;16
+119;Gökçil Durmuş;Satış Temsilcisi;2021-10-24;16
+120;Nezengül Duran;Müdür;2020-02-25;16
+121;Aliabbas Arslan;Satış Temsilcisi;2023-01-24;16
+122;Birgit Gülen;Müdür;2021-03-27;17
+123;Sebattin Çetin;Kasiyer;2020-11-09;17
+124;Dilhuş Şener;Kasiyer;2021-07-31;17
+125;Cihandide İhsanoğlu;Kasiyer;2024-02-23;17
+126;Boynak Aslan;Satış Temsilcisi;2021-12-15;17
+127;Gönen Çetin;Müdür;2023-03-17;18
+128;Çetinsu Tevetoğlu;Satış Temsilcisi;2021-12-30;18
+129;Ballı Mansız;Satış Temsilcisi;2020-04-01;18
+130;Tekbay Tarhan;Kasiyer;2021-04-17;18
+131;Eşref Tarhan;Müdür;2023-06-19;18
+132;Refik Akar;Kasiyer;2020-09-26;19
+133;Günar Akdeniz;Satış Temsilcisi;2022-09-21;19
+134;Göksev Bilge;Satış Temsilcisi;2022-03-30;19
+135;Naz Dumanlı;Kasiyer;2022-04-09;19
+136;Ruhsat Duran;Satış Temsilcisi;2023-12-11;19
+137;Şelâle Şama;Satış Temsilcisi;2023-10-22;20
+138;Us Çetin;Satış Temsilcisi;2021-09-12;20
+139;Bilginur Bilir;Satış Temsilcisi;2022-02-01;20
+140;Kezban Sakarya;Müdür;2024-11-21;20
+141;Revza Ülker;Müdür;2021-02-02;20
+142;Oktüremiş Yaman;Kasiyer;2022-04-12;20
+143;Neptün Aksu;Satış Temsilcisi;2021-08-28;21
+144;Noman Akdeniz;Satış Temsilcisi;2023-07-29;21
+145;Yoruç Akça;Müdür;2023-10-04;21
+146;Acar Güçlü;Müdür;2020-01-03;21
+147;Ömür Karadeniz;Müdür;2021-10-11;21
+148;Besin Gül;Kasiyer;2024-03-10;21
+149;Acar Hançer;Satış Temsilcisi;2020-04-17;22
+150;Yahşi Aksu;Satış Temsilcisi;2023-02-02;22
+151;Mestur Çamurcuoğlu;Satış Temsilcisi;2023-03-13;22
+152;Şerafeddin İnönü;Müdür;2020-09-24;22
+153;Şafii Akdeniz;Satış Temsilcisi;2024-03-03;22
+154;Ferat Akgündüz;Satış Temsilcisi;2021-03-22;22
+155;Taciddin Aksu;Müdür;2022-07-30;22
+156;Leyli Şama;Kasiyer;2022-05-26;22
+157;Suat Şama;Müdür;2023-11-12;22
+158;Server Akça;Kasiyer;2024-09-17;23
+159;Kübran Aslan;Satış Temsilcisi;2021-03-01;23
+160;Avşin Öcalan;Satış Temsilcisi;2020-05-12;23
+161;Ulutay Şensoy;Müdür;2022-01-31;23
+162;Danış Bilge;Satış Temsilcisi;2021-08-22;23
+163;Onursu Zorlu;Satış Temsilcisi;2023-01-15;23
+164;Çeviköz Öcalan;Satış Temsilcisi;2023-10-15;23
+165;Nevsale Türk;Satış Temsilcisi;2021-06-03;23
+166;Ramadan Dumanlı;Müdür;2022-05-03;23
+167;Erdogan Yaman;Kasiyer;2023-06-13;24
+168;Bağdaş Öcalan;Müdür;2020-10-23;24
+169;Rohat Ergül;Satış Temsilcisi;2024-02-09;24
+170;Öge Şensoy;Müdür;2023-01-01;24
+171;Yalazabay Aksu;Müdür;2023-02-12;24
+172;Huzuri Ülker;Müdür;2023-06-22;25
+173;Muhiye Ertaş;Satış Temsilcisi;2024-03-31;25
+174;Adak Akçay;Kasiyer;2021-02-10;25
+175;Kısmet Akgündüz;Kasiyer;2022-07-10;25
+176;Sultane İnönü;Müdür;2020-04-10;25
+177;Akçasu Çamurcuoğlu;Kasiyer;2021-04-05;25
+178;Zeynelabidin Bilgin;Satış Temsilcisi;2021-09-10;25
+179;Rasul Bilge;Kasiyer;2021-01-23;25
+180;Serezli Arsoy;Satış Temsilcisi;2024-08-18;25
+181;Erten Karadeniz;Müdür;2024-05-16;26
+182;Hafıza Akçay;Satış Temsilcisi;2020-08-24;26
+183;Fenni Akdeniz;Satış Temsilcisi;2020-09-12;26
+184;Ayşan Dumanlı;Satış Temsilcisi;2022-05-21;26
+185;Çakar Yorulmaz;Kasiyer;2023-06-10;26
+186;Barsen Yıldırım;Satış Temsilcisi;2022-07-31;26
+187;Üçgül Hayrioğlu;Satış Temsilcisi;2021-09-11;27
+188;Derkay Şensoy;Kasiyer;2021-06-07;27
+189;Arısoy Hançer;Müdür;2022-10-09;27
+190;Tanır Yorulmaz;Satış Temsilcisi;2024-08-31;27
+191;Günver İhsanoğlu;Satış Temsilcisi;2022-06-26;27
+192;Gül Eraslan;Satış Temsilcisi;2021-02-14;27
+193;Möhsim Mansız;Satış Temsilcisi;2023-10-05;27
+194;Sidar Ertaş;Satış Temsilcisi;2020-01-04;27
+195;Teber Demirel;Satış Temsilcisi;2023-09-01;27
+196;Hanedan Zorlu;Satış Temsilcisi;2023-07-25;27
+197;Torhan Sezgin;Kasiyer;2024-10-11;28
+198;Taygan Akçay;Kasiyer;2021-10-05;28
+199;Besin Yaman;Satış Temsilcisi;2023-12-11;28
+200;Yıldır Yorulmaz;Satış Temsilcisi;2022-07-20;28
+201;Muratcan Gül;Kasiyer;2024-06-26;28
+202;Suphi Zorlu;Satış Temsilcisi;2023-07-24;28
+203;Yağızkurt Demir;Kasiyer;2023-08-11;28
+204;Çelikyürek Fırat;Müdür;2020-05-30;28
+205;Siti Akgündüz;Satış Temsilcisi;2022-05-08;28
+206;Ongay Akçay;Satış Temsilcisi;2024-03-15;28
+207;Simten Eraslan;Kasiyer;2021-07-10;29
+208;Kifaye Dumanlı;Müdür;2023-05-13;29
+209;Nevgin Şener;Kasiyer;2022-05-04;29
+210;İsmet Öcalan;Satış Temsilcisi;2021-10-26;29
+211;Sunel Gül;Satış Temsilcisi;2020-06-07;29
+212;Özdoğdu Çamurcuoğlu;Kasiyer;2022-12-06;29
+213;Feryas Fırat;Satış Temsilcisi;2021-03-10;29
+214;Abiye Karadeniz;Satış Temsilcisi;2024-04-19;29
+215;Feremez Şener;Müdür;2020-08-04;29
+216;Vildane Güçlü;Satış Temsilcisi;2024-09-13;29
+217;Cavit Akgündüz;Satış Temsilcisi;2023-08-27;30
+218;Birsen Sezer;Kasiyer;2024-08-30;30
+219;Celilay Sezgin;Kasiyer;2020-01-03;30
+220;Gümüştekin Tevetoğlu;Kasiyer;2022-06-03;30
+221;Dilara Sezer;Satış Temsilcisi;2023-04-24;30
+222;Açılay İnönü;Satış Temsilcisi;2020-10-20;30
+223;Tagangül Yılmaz;Müdür;2020-03-14;30
+224;Fitnat Arslan;Satış Temsilcisi;2024-11-17;30
+225;Kayrabay Çetin;Satış Temsilcisi;2020-07-01;30
+226;Tuğçe Ergül;Satış Temsilcisi;2020-12-24;31
+227;Rüşen Öcalan;Kasiyer;2021-11-18;31
+228;Tolonbay Yılmaz;Satış Temsilcisi;2022-10-17;31
+229;Sadat Yüksel;Satış Temsilcisi;2023-11-17;31
+230;Evrimer Akçay;Satış Temsilcisi;2020-12-22;31
+231;Sadeti Sezgin;Satış Temsilcisi;2024-04-01;31
+232;Kuddusi Arsoy;Kasiyer;2021-05-26;31
+233;Laika Çorlu;Müdür;2023-07-13;31
+234;Benek Bilge;Satış Temsilcisi;2021-01-04;32
+235;Hüda Sezer;Kasiyer;2020-04-05;32
+236;Sami Gül;Satış Temsilcisi;2022-05-14;32
+237;Bilgütay Akar;Kasiyer;2022-05-28;32
+238;Tayyibe Bilge;Satış Temsilcisi;2023-07-22;32
+239;Zümre Zengin;Satış Temsilcisi;2021-04-24;32
+240;İmam Akdeniz;Müdür;2021-04-03;33
+241;Timurtaş Durdu;Kasiyer;2020-09-09;33
+242;Meveddet Ertaş;Satış Temsilcisi;2021-12-05;33
+243;Yurtseven Zengin;Satış Temsilcisi;2020-03-07;33
+244;Aydinç Öcalan;Satış Temsilcisi;2021-02-22;33
+245;Minibe Öcalan;Satış Temsilcisi;2024-02-27;33
+246;Abdülkerim Sezer;Müdür;2022-12-31;33
+247;Tamaydın Akçay;Kasiyer;2023-06-20;33
+248;Sencar Çorlu;Kasiyer;2024-04-13;34
+249;Memili Öcalan;Kasiyer;2021-05-21;34
+250;Sayin Yüksel;Satış Temsilcisi;2023-07-19;34
+251;Sevginur Eraslan;Satış Temsilcisi;2020-04-13;34
+252;Abiye Hançer;Müdür;2024-10-29;34
+253;Birgit Arsoy;Müdür;2021-10-12;34
+254;Fügen Demirel;Kasiyer;2023-12-30;34
+255;Efil Korutürk;Satış Temsilcisi;2020-03-09;34
+256;Feryas Demirel;Müdür;2020-08-13;34
+257;Harbinaz Yıldırım;Satış Temsilcisi;2020-12-11;35
+258;Meryeme Gülen;Müdür;2021-08-07;35
+259;Emiş Ülker;Kasiyer;2022-02-18;35
+260;Bozbağ Alemdar;Müdür;2024-05-22;35
+261;Mümtaze Soylu;Müdür;2022-09-26;35
+262;Duyguhan Kısakürek;Kasiyer;2022-08-15;35
+263;Selmin Mansız;Kasiyer;2020-08-09;35
+264;Şahinbey Karadeniz;Satış Temsilcisi;2020-02-20;36
+265;Kızıltunç Sezer;Kasiyer;2020-10-04;36
+266;Tan Akgündüz;Müdür;2024-03-27;36
+267;Şehza Şensoy;Kasiyer;2022-01-13;36
+268;Muvahhide Arsoy;Satış Temsilcisi;2024-07-31;36
+269;Mürit Yorulmaz;Kasiyer;2023-07-16;37
+270;Koçkan Fırat;Müdür;2023-12-01;37
+271;Sağcan Arsoy;Kasiyer;2020-06-27;37
+272;Aşir Aslan;Kasiyer;2024-12-23;37
+273;Gökbudun Durdu;Müdür;2020-06-11;37
+274;Çaltı Arsoy;Müdür;2023-05-14;37
+275;Minibe Ergül;Satış Temsilcisi;2021-12-30;38
+276;Müzekker Akar;Satış Temsilcisi;2020-05-28;38
+277;Doğuhan Ergül;Satış Temsilcisi;2021-05-28;38
+278;Silanur Zengin;Kasiyer;2024-04-16;38
+279;Özpetek Akgündüz;Kasiyer;2021-01-29;38
+280;Şemsinisa Tevetoğlu;Kasiyer;2024-07-02;38
+281;Gülsü Sakarya;Satış Temsilcisi;2024-10-04;38
+282;Ezgütekin Bilgin;Müdür;2024-12-12;38
+283;Tezol Zengin;Satış Temsilcisi;2022-03-11;38
+284;Merdi Aslan;Satış Temsilcisi;2022-01-23;38
+285;Gabel Kısakürek;Satış Temsilcisi;2022-05-16;39
+286;Topuz Akça;Satış Temsilcisi;2024-02-19;39
+287;Behiza Öcalan;Satış Temsilcisi;2022-03-18;39
+288;Yelesen Durmuş;Satış Temsilcisi;2024-05-18;39
+289;İde Arsoy;Kasiyer;2020-10-27;39
+290;Begim Zorlu;Müdür;2020-08-01;39
+291;Masume Ülker;Satış Temsilcisi;2021-11-16;39
+292;Abdülcemal Karadeniz;Kasiyer;2024-01-12;39
+293;Anargül İhsanoğlu;Satış Temsilcisi;2020-12-29;40
+294;Mehmed İhsanoğlu;Kasiyer;2024-06-19;40
+295;Taciddin Hayrioğlu;Satış Temsilcisi;2021-03-16;40
+296;Türabi Soylu;Satış Temsilcisi;2023-08-21;40
+297;Münezzer Tarhan;Kasiyer;2021-03-14;40
+298;Fahrullah Eraslan;Satış Temsilcisi;2023-10-29;40
+299;Belgizar Korutürk;Kasiyer;2020-01-06;40
+300;Nevsal Zorlu;Satış Temsilcisi;2021-09-19;41
+301;Şendoğan Manço;Kasiyer;2024-08-25;41
+302;Emin Şensoy;Kasiyer;2024-05-24;41
+303;Şeyda Aslan;Kasiyer;2022-12-06;41
+304;Yunt Çamurcuoğlu;Kasiyer;2021-03-05;41
+305;Sevim Mansız;Kasiyer;2021-01-18;41
+306;Safura Bilgin;Satış Temsilcisi;2021-04-01;41
+307;Evde Seven;Satış Temsilcisi;2022-11-29;42
+308;Binbaşar İhsanoğlu;Müdür;2021-01-07;42
+309;Şekim Akça;Kasiyer;2024-03-23;42
+310;Gülzadiye Karadeniz;Satış Temsilcisi;2020-12-17;42
+311;Uyanser Yaman;Kasiyer;2020-01-06;42
+312;Aytek Kısakürek;Kasiyer;2024-03-16;42
+313;Divan Aslan;Satış Temsilcisi;2022-01-23;43
+314;Gülnaziye Karadeniz;Satış Temsilcisi;2023-02-25;43
+315;Nurmelek Yaman;Müdür;2021-07-24;43
+316;Hasgül Soylu;Satış Temsilcisi;2023-12-15;43
+317;Vildane Hayrioğlu;Satış Temsilcisi;2020-02-14;43
+318;Telim Akgündüz;Satış Temsilcisi;2024-08-18;43
+319;Noman Aksu;Satış Temsilcisi;2023-07-26;44
+320;Tekiner Sezer;Müdür;2024-03-09;44
+321;Bediriye Seven;Satış Temsilcisi;2022-02-22;44
+322;Filit Çorlu;Müdür;2021-07-10;44
+323;Erkılıç Çamurcuoğlu;Satış Temsilcisi;2020-12-25;44
+324;Evde Soylu;Müdür;2024-01-10;44
+325;Nevsale Zorlu;Müdür;2021-05-29;44
+326;Enes Sezgin;Müdür;2020-10-12;45
+327;Henife Alemdar;Kasiyer;2022-04-06;45
+328;Acar İhsanoğlu;Satış Temsilcisi;2020-05-04;45
+329;Kifaye Sezgin;Satış Temsilcisi;2023-10-18;45
+330;Burakhan Yüksel;Satış Temsilcisi;2021-10-16;45
+331;Karaca Öcalan;Kasiyer;2020-04-17;46
+332;Güverçin Hayrioğlu;Satış Temsilcisi;2021-04-24;46
+333;Yolal Erdoğan;Kasiyer;2023-03-09;46
+334;Gülder Yüksel;Kasiyer;2021-05-15;46
+335;Güngören Aksu;Satış Temsilcisi;2021-12-19;46
+336;Aktemür Soylu;Müdür;2022-03-15;47
+337;Bidayet Tevetoğlu;Satış Temsilcisi;2024-07-23;47
+338;Ökkaş Eraslan;Kasiyer;2020-03-08;47
+339;Hüsmen Akçay;Satış Temsilcisi;2024-01-07;47
+340;Rabbiye Mansız;Kasiyer;2023-05-28;47
+341;Borahan Yüksel;Satış Temsilcisi;2021-03-13;47
+342;Asiman Şener;Satış Temsilcisi;2021-05-05;47
+343;Alattin Bilir;Müdür;2024-02-16;47
+344;Fehmiye Ülker;Satış Temsilcisi;2022-10-15;48
+345;Saygın Seven;Satış Temsilcisi;2022-01-03;48
+346;Saçı Ülker;Kasiyer;2020-04-17;48
+347;Nazıdil Bilge;Satış Temsilcisi;2020-08-04;48
+348;Tuyuğ Sezgin;Kasiyer;2021-04-16;48
+349;Hüsnühâl Yaman;Satış Temsilcisi;2020-05-14;49
+350;Niyazi Arslan;Kasiyer;2020-12-01;49
+351;Simten Yorulmaz;Müdür;2020-12-11;49
+352;Cihandide Bilge;Satış Temsilcisi;2020-08-09;49
+353;Hunalp Demir;Satış Temsilcisi;2023-01-17;49
+354;Monis Yaman;Müdür;2023-09-13;49
+355;Öryürek Arslan;Müdür;2021-12-08;49
+356;Nevsale Şama;Kasiyer;2022-11-09;50
+357;Dalkılıç Akgündüz;Kasiyer;2023-01-18;50
+358;Hüsmen Manço;Kasiyer;2023-10-19;50
+359;Mahsun Tarhan;Müdür;2021-12-29;50
+360;Telim Sakarya;Kasiyer;2021-04-19;50
+361;Ümmühan Dumanlı;Kasiyer;2024-12-24;50
+362;Fehim Kısakürek;Satış Temsilcisi;2024-06-26;50
+363;Rana Mansız;Satış Temsilcisi;2023-02-21;51
+364;Gülenay Sezer;Satış Temsilcisi;2021-03-19;51
+365;Nabil İnönü;Kasiyer;2020-08-26;51
+366;Nazimet Demir;Satış Temsilcisi;2024-04-13;51
+367;Ömür Şafak;Kasiyer;2024-11-12;51
+368;Ağakişi Seven;Müdür;2022-07-13;51
+369;İzgü Çetin;Müdür;2024-07-20;51
+370;Şerafeddin Çorlu;Satış Temsilcisi;2021-05-04;51
+371;Temuçin Ergül;Müdür;2020-03-03;51
+372;Feryas Durmuş;Kasiyer;2024-04-06;52
+373;Umuşan Güçlü;Satış Temsilcisi;2020-09-04;52
+374;Tahir Soylu;Müdür;2020-04-07;52
+375;Nurtaç İhsanoğlu;Kasiyer;2024-11-11;52
+376;Bahittin Demir;Satış Temsilcisi;2021-12-17;52
+377;Borahan Dumanlı;Kasiyer;2023-07-20;52
+378;Mehmed Zengin;Satış Temsilcisi;2024-04-13;52
+379;Gülbeyan İhsanoğlu;Müdür;2024-01-16;53
+380;Işın İnönü;Satış Temsilcisi;2024-12-03;53
+381;Merdi Öcalan;Satış Temsilcisi;2024-02-19;53
+382;Çaltı Ülker;Müdür;2023-09-08;53
+383;Merva Sakarya;Satış Temsilcisi;2022-01-02;53
+384;Metinkaya Hançer;Satış Temsilcisi;2020-01-28;54
+385;Uğan Akdeniz;Satış Temsilcisi;2020-05-12;54
+386;Peren Akçay;Kasiyer;2024-10-11;54
+387;Nurgil Zorlu;Satış Temsilcisi;2020-04-24;54
+388;Ergün Bilir;Kasiyer;2024-08-26;54
+389;Feden Aksu;Satış Temsilcisi;2024-06-26;54
+390;Sağıt Akçay;Satış Temsilcisi;2020-02-12;54
+391;Mahigül Arslan;Satış Temsilcisi;2024-08-15;54
+392;Akmaral İhsanoğlu;Kasiyer;2022-08-09;54
+393;Özakan Çorlu;Satış Temsilcisi;2022-03-03;54
+394;Şahdiye Kısakürek;Müdür;2022-04-24;55
+395;Eşref Öcalan;Kasiyer;2023-04-17;55
+396;Tagangül Soylu;Satış Temsilcisi;2021-04-23;55
+397;Yasemen Gülen;Satış Temsilcisi;2022-08-31;55
+398;Müret Şafak;Müdür;2021-10-13;55
+399;Ayaydın Akçay;Satış Temsilcisi;2021-07-30;55
+400;Canan Gül;Satış Temsilcisi;2020-09-11;55
+401;Öncel Karadeniz;Kasiyer;2023-07-20;55
+402;Nurveren Sezer;Müdür;2023-02-07;56
+403;Gülfari Sezgin;Satış Temsilcisi;2023-04-10;56
+404;Feyzin Akçay;Satış Temsilcisi;2022-06-15;56
+405;Mecit Duran;Kasiyer;2024-10-29;56
+406;Argu Sezer;Satış Temsilcisi;2020-12-11;56
+407;Erbil Ertaş;Satış Temsilcisi;2020-12-02;56
+408;Zubeyde Şafak;Kasiyer;2021-05-14;56
+409;Mahir Bilir;Satış Temsilcisi;2020-10-22;56
+410;Dilder Hayrioğlu;Kasiyer;2024-12-28;56
+411;Noman Ergül;Satış Temsilcisi;2020-03-28;57
+412;Atiyye Yüksel;Müdür;2024-12-14;57
+413;Arkut Arsoy;Kasiyer;2024-07-14;57
+414;Hüda Ülker;Satış Temsilcisi;2021-06-30;57
+415;Bengibay Akar;Müdür;2020-01-14;57
+416;Azettin Erdoğan;Kasiyer;2022-02-26;58
+417;Heyvetullah Demirel;Satış Temsilcisi;2020-10-28;58
+418;Tunguç Durmuş;Satış Temsilcisi;2021-11-09;58
+419;Olca Yılmaz;Satış Temsilcisi;2023-09-10;58
+420;Vâlâ Akça;Satış Temsilcisi;2023-01-16;58
+421;Süheyda Alemdar;Kasiyer;2023-09-12;58
+422;Idık Arslan;Müdür;2024-09-11;58
+423;Atanur Zengin;Satış Temsilcisi;2022-04-05;58
+424;Köker Manço;Satış Temsilcisi;2022-04-17;59
+425;Kardelen Aslan;Müdür;2024-11-21;59
+426;İmam Bilgin;Satış Temsilcisi;2021-09-17;59
+427;Hafıza Duran;Müdür;2021-07-18;59
+428;Hüryaşar Korutürk;Satış Temsilcisi;2021-05-20;59
+429;Arıel Türk;Satış Temsilcisi;2021-01-12;60
+430;Tuğtaş Yaman;Satış Temsilcisi;2021-01-30;60
+431;Abdülahat Ülker;Satış Temsilcisi;2023-03-24;60
+432;Hüsmen Aksu;Satış Temsilcisi;2021-09-27;60
+433;Velitdin Akar;Kasiyer;2022-10-05;60
+434;Oymak Demir;Kasiyer;2021-09-07;60
+435;Aynımah Akçay;Satış Temsilcisi;2021-10-12;60
+436;Gülper Ertaş;Satış Temsilcisi;2022-09-09;60
+437;Göken Tevetoğlu;Satış Temsilcisi;2023-07-19;60
+438;Abdulgazi Akça;Satış Temsilcisi;2022-01-06;61
+439;Üçgül Gülen;Müdür;2024-03-01;61
+440;Ferinaz Gülen;Satış Temsilcisi;2024-02-23;61
+441;Baytal Durmuş;Kasiyer;2024-06-07;61
+442;Sadeti Sezer;Müdür;2021-08-31;61
+443;Dilder Sezer;Satış Temsilcisi;2023-10-02;61
+444;Övün Akar;Kasiyer;2022-04-25;61
+445;İklim Akçay;Müdür;2020-12-29;62
+446;Yamin Mansız;Satış Temsilcisi;2023-09-01;62
+447;Çokan Zengin;Satış Temsilcisi;2024-03-19;62
+448;Arcan İhsanoğlu;Müdür;2020-08-01;62
+449;Dölensoy Akça;Satış Temsilcisi;2020-09-10;62
+450;Türcan Şener;Kasiyer;2021-01-02;62
+451;Şevket Zorlu;Satış Temsilcisi;2024-10-13;62
+452;İzel Eraslan;Kasiyer;2021-12-19;62
+453;Taşar Bilge;Müdür;2023-11-07;62
+454;Öğet Bilir;Satış Temsilcisi;2020-12-03;62
+455;Zeyno Soylu;Kasiyer;2021-02-15;63
+456;Sakip Duran;Kasiyer;2020-02-07;63
+457;Musaffa Demir;Satış Temsilcisi;2022-01-10;63
+458;Nuriyet Sakarya;Satış Temsilcisi;2021-08-09;63
+459;Türcan Alemdar;Kasiyer;2023-05-09;63
+460;Güler Eraslan;Satış Temsilcisi;2020-02-02;63
+461;Masume Çetin;Satış Temsilcisi;2020-04-22;63
+462;Nalân Türk;Satış Temsilcisi;2020-11-21;63
+463;İlkbahar Zorlu;Satış Temsilcisi;2021-12-13;63
+464;Akçabay Bilir;Satış Temsilcisi;2020-04-07;64
+465;Borahan Duran;Satış Temsilcisi;2023-04-14;64
+466;Nuyan Mansız;Satış Temsilcisi;2024-09-04;64
+467;Muhyettin Soylu;Kasiyer;2022-01-07;64
+468;Emine. Kısakürek;Satış Temsilcisi;2023-06-13;64
+469;Mecide Tevetoğlu;Müdür;2023-08-24;64
+470;Aylil Türk;Satış Temsilcisi;2020-06-15;64
+471;Atnan Yüksel;Satış Temsilcisi;2024-10-15;65
+472;Haciali İnönü;Müdür;2022-01-01;65
+473;Atatöre Çamurcuoğlu;Satış Temsilcisi;2020-08-23;65
+474;Siper Akgündüz;Müdür;2024-10-09;65
+475;Çavuldur Sezgin;Satış Temsilcisi;2020-04-08;65
+476;Berki İnönü;Kasiyer;2022-05-05;65
+477;Yosma Sezer;Satış Temsilcisi;2021-10-07;65
+478;Seçme Arsoy;Kasiyer;2024-05-01;65
+479;Gülfari Yaman;Kasiyer;2023-03-19;65
+480;Çilga Korutürk;Satış Temsilcisi;2024-05-30;66
+481;Ergün Türk;Satış Temsilcisi;2022-12-29;66
+482;Ramadan Durdu;Kasiyer;2020-02-22;66
+483;Gabel Sakarya;Satış Temsilcisi;2022-05-04;66
+484;Bezek Korutürk;Müdür;2022-06-25;66
+485;Işıman Bilir;Satış Temsilcisi;2022-08-03;66
+486;Oktüremiş Erdoğan;Müdür;2023-09-02;67
+487;Öğet Akça;Müdür;2024-03-16;67
+488;Özdoğdu Gülen;Satış Temsilcisi;2021-06-03;67
+489;Deviner Akgündüz;Kasiyer;2021-10-04;67
+490;Nafii İnönü;Kasiyer;2022-03-03;67
+491;Selmin Şener;Kasiyer;2020-03-27;67
+492;Aybora Demir;Kasiyer;2020-01-11;67
+493;Semrin Öcalan;Müdür;2024-04-29;67
+494;Halidun Demir;Satış Temsilcisi;2021-07-09;67
+495;Züheyla Mansız;Satış Temsilcisi;2024-10-30;67
+496;Bilgen Duran;Müdür;2021-12-09;68
+497;Arıel Akdeniz;Kasiyer;2022-10-20;68
+498;Ayyaruk Akdeniz;Satış Temsilcisi;2022-06-04;68
+499;Günsel Bilge;Satış Temsilcisi;2022-02-08;68
+500;Feryas Yaman;Satış Temsilcisi;2021-02-21;68
+501;Kızıl Durdu;Satış Temsilcisi;2020-07-19;69
+502;Edgübay Sezgin;Kasiyer;2023-02-05;69
+503;Gülsevil Akar;Satış Temsilcisi;2021-01-17;69
+504;Tutkucan Çorlu;Satış Temsilcisi;2022-08-18;69
+505;Nazimet Duran;Kasiyer;2024-08-31;69
+506;Ruhide Arsoy;Kasiyer;2022-01-04;70
+507;Nevsal Çetin;Satış Temsilcisi;2021-07-13;70
+508;Kanpulat Soylu;Satış Temsilcisi;2024-06-14;70
+509;Gülfeza Tarhan;Satış Temsilcisi;2021-01-04;70
+510;Acarkan Bilir;Müdür;2024-09-07;70
+511;Karaer Gül;Kasiyer;2023-04-13;70
+512;Asalet Yıldırım;Kasiyer;2022-12-10;70
+513;Durgadin Duran;Müdür;2020-08-11;70
+514;Sancak Arsoy;Satış Temsilcisi;2020-05-14;70
+515;Alkor Hayrioğlu;Müdür;2022-09-17;70
+516;Dalkılıç Erdoğan;Satış Temsilcisi;2023-09-24;71
+517;Selmin Durmuş;Satış Temsilcisi;2021-07-19;71
+518;Uludağ Mansız;Satış Temsilcisi;2022-08-03;71
+519;Mishat Çorlu;Kasiyer;2024-10-10;71
+520;Mazlum İnönü;Kasiyer;2024-10-25;71
+521;Övün Seven;Satış Temsilcisi;2023-07-31;71
+522;Cabir Akçay;Satış Temsilcisi;2020-09-06;72
+523;İmge Alemdar;Kasiyer;2020-11-18;72
+524;Tümkurt Yaman;Kasiyer;2023-04-16;72
+525;Abdulgazi Akar;Kasiyer;2022-11-20;72
+526;Müsemma Arsoy;Kasiyer;2024-09-08;72
+527;Rafia Arsoy;Satış Temsilcisi;2022-04-04;72
+528;Dilder Karadeniz;Satış Temsilcisi;2020-08-02;72
+529;Kiramettin Hayrioğlu;Müdür;2022-10-09;73
+530;Öztek Alemdar;Satış Temsilcisi;2024-04-01;73
+531;Övün Güçlü;Satış Temsilcisi;2023-07-07;73
+532;Dinçsü Manço;Müdür;2020-09-11;73
+533;Gülözge İnönü;Kasiyer;2022-06-14;73
+534;Zebirce Erdoğan;Kasiyer;2022-07-10;74
+535;Emirşan Seven;Kasiyer;2020-08-05;74
+536;Tule Dumanlı;Satış Temsilcisi;2023-06-08;74
+537;Mehdiye Tevetoğlu;Kasiyer;2021-06-06;74
+538;Nazlim Zorlu;Müdür;2022-08-20;74
+539;Cantez Şener;Satış Temsilcisi;2024-03-11;74
+540;Alabezek Yıldırım;Satış Temsilcisi;2022-05-10;75
+541;Salkın Tevetoğlu;Satış Temsilcisi;2020-12-12;75
+542;Yalgın Yorulmaz;Kasiyer;2021-09-28;75
+543;Nesip Hayrioğlu;Müdür;2023-09-27;75
+544;Onurcan Şafak;Müdür;2023-07-28;75
+545;Sabır Arslan;Müdür;2024-06-15;76
+546;Bilkay Hançer;Satış Temsilcisi;2022-12-18;76
+547;Feyha Akar;Satış Temsilcisi;2021-01-03;76
+548;Mecit Öcalan;Kasiyer;2022-08-13;76
+549;Haluk Akçay;Satış Temsilcisi;2022-05-16;76
+550;Fetullah Şama;Satış Temsilcisi;2024-10-23;76
+551;Gökperi Ertaş;Kasiyer;2020-10-16;76
+552;Semat Tarhan;Kasiyer;2022-05-09;76
+553;Mestur Hayrioğlu;Satış Temsilcisi;2021-11-29;77
+554;Başay İhsanoğlu;Kasiyer;2022-08-08;77
+555;Yücelen Akgündüz;Kasiyer;2024-08-11;77
+556;Doğannur Çetin;Müdür;2024-03-27;77
+557;Alcan Ertaş;Satış Temsilcisi;2024-04-27;77
+558;Tulun Yılmaz;Müdür;2024-10-22;77
+559;Aliihsan Alemdar;Satış Temsilcisi;2023-03-22;77
+560;Ezgin Şener;Kasiyer;2023-02-15;78
+561;Hurican Bilir;Kasiyer;2021-04-04;78
+562;Möhsim Duran;Müdür;2022-10-12;78
+563;Canur Manço;Müdür;2020-08-27;78
+564;Kenter Çamurcuoğlu;Kasiyer;2020-04-29;78
+565;Sezal Soylu;Müdür;2021-07-13;78
+566;Ağakişi Akçay;Kasiyer;2020-06-12;78
+567;Tan Duran;Satış Temsilcisi;2021-10-15;78
+568;Aysevim Arsoy;Müdür;2024-12-09;79
+569;Aksay Akçay;Satış Temsilcisi;2020-04-01;79
+570;Feyha Şener;Satış Temsilcisi;2023-10-20;79
+571;Akgöl Çorlu;Satış Temsilcisi;2023-07-31;79
+572;Subutiye Aksu;Kasiyer;2023-12-17;79
+573;Şahıgül Akgündüz;Müdür;2022-03-03;79
+574;Mestur Mansız;Satış Temsilcisi;2021-07-12;79
+575;Özbay Türk;Kasiyer;2024-06-22;79
+576;Alattin Soylu;Satış Temsilcisi;2020-05-22;79
+577;Barışcan Bilgin;Satış Temsilcisi;2023-07-20;79
+578;Tiğin Yıldırım;Kasiyer;2020-01-29;80
+579;Erinçer Sakarya;Kasiyer;2020-01-09;80
+580;İlim Durmuş;Kasiyer;2022-12-16;80
+581;İlkbahar Mansız;Satış Temsilcisi;2022-01-11;80
+582;Bahittin İhsanoğlu;Kasiyer;2022-04-05;80
+583;Oğulbaş Şafak;Satış Temsilcisi;2024-10-31;80
+584;Selatin İnönü;Satış Temsilcisi;2020-08-26;80
+585;Türknur Fırat;Satış Temsilcisi;2021-10-03;81
+586;Vedat Akçay;Satış Temsilcisi;2023-07-29;81
+587;Tulun Mansız;Müdür;2024-05-15;81
+588;Afife Aksu;Müdür;2020-08-05;81
+589;Gülel Türk;Satış Temsilcisi;2022-10-06;81
+590;Uzsoy Ertaş;Satış Temsilcisi;2023-03-22;81
+591;Ümmühan Akgündüz;Müdür;2023-05-15;82
+592;Şide Fırat;Satış Temsilcisi;2022-04-02;82
+593;Kezban Aslan;Satış Temsilcisi;2023-03-16;82
+594;Tanyu Aslan;Kasiyer;2022-01-31;82
+595;Ülküm Durdu;Satış Temsilcisi;2024-06-29;82
+596;Hürdoğan Ertaş;Müdür;2021-01-29;82
+597;Masume Bilgin;Müdür;2023-04-28;82
+598;Merim Aksu;Satış Temsilcisi;2020-02-02;83
+599;Elnur Durdu;Kasiyer;2021-10-12;83
+600;Nura Aksu;Müdür;2024-05-17;83
+601;Mutluhan Türk;Satış Temsilcisi;2023-09-17;83
+602;Zerafet Mansız;Kasiyer;2023-07-04;83
+603;Sevim Dumanlı;Satış Temsilcisi;2024-06-10;83
+604;Uğan Kısakürek;Kasiyer;2024-10-27;83
+605;Hadrey Çetin;Satış Temsilcisi;2024-11-10;84
+606;Halenur Aslan;Müdür;2021-08-17;84
+607;Ahsen Çetin;Satış Temsilcisi;2024-09-07;84
+608;Kumral Eraslan;Satış Temsilcisi;2021-07-21;84
+609;Züfer Yüksel;Kasiyer;2024-01-11;84
+610;Ervaniye Durdu;Satış Temsilcisi;2024-01-14;84
+611;Odkanlı Fırat;Kasiyer;2021-08-09;85
+612;Göli Arslan;Satış Temsilcisi;2022-02-09;85
+613;Basım Sezgin;Satış Temsilcisi;2023-01-14;85
+614;Asım Durdu;Kasiyer;2023-12-10;85
+615;Rüknettin Duran;Kasiyer;2023-06-25;85
+616;Coşkun Akdeniz;Satış Temsilcisi;2021-10-10;85
+617;Kâmil Demirel;Satış Temsilcisi;2023-10-27;85
+618;Abdulmenaf Öcalan;Satış Temsilcisi;2022-08-30;85
+619;Buhari Akçay;Satış Temsilcisi;2024-10-05;85
+620;Sevdinar Şensoy;Satış Temsilcisi;2022-06-13;85
+621;Tanak Durmuş;Müdür;2021-11-12;86
+622;Pehlil İhsanoğlu;Satış Temsilcisi;2023-08-13;86
+623;Vargın Fırat;Kasiyer;2021-12-22;86
+624;Afer Hançer;Satış Temsilcisi;2023-01-05;86
+625;Ülküm Dumanlı;Müdür;2023-12-11;86
+626;Göli Aslan;Satış Temsilcisi;2021-10-23;86
+627;Ümmahan Yorulmaz;Satış Temsilcisi;2024-09-26;86
+628;Zennun Tarhan;Müdür;2020-10-04;87
+629;Neslinur Bilgin;Satış Temsilcisi;2024-05-01;87
+630;Bilkay İhsanoğlu;Satış Temsilcisi;2023-04-17;87
+631;Meveddet Demir;Satış Temsilcisi;2023-12-29;87
+632;İlklima Seven;Satış Temsilcisi;2023-01-21;87
+633;Nurveren Ülker;Satış Temsilcisi;2020-12-12;87
+634;Sevdinar Yaman;Satış Temsilcisi;2024-11-17;87
+635;İsra Arslan;Satış Temsilcisi;2024-06-08;87
+636;Sunay Sakarya;Kasiyer;2022-09-29;87
+637;Sayin Hayrioğlu;Kasiyer;2021-05-28;87
+638;Şöhret Fırat;Satış Temsilcisi;2021-08-30;88
+639;Mevlüdiye Manço;Kasiyer;2024-08-23;88
+640;Özkent Duran;Müdür;2020-11-17;88
+641;Özerdinç Güçlü;Satış Temsilcisi;2024-12-02;88
+642;Tekbay Bilir;Satış Temsilcisi;2021-03-24;88
+643;Öktürk Akça;Kasiyer;2020-11-10;88
+644;Müveddet Korutürk;Kasiyer;2022-02-25;88
+645;Havse Bilir;Müdür;2020-08-04;88
+646;Ferihan Fırat;Satış Temsilcisi;2021-08-20;88
+647;Evrimer Güçlü;Kasiyer;2020-02-16;88
+648;Öktürk Fırat;Satış Temsilcisi;2023-11-25;89
+649;Şevketfeza Akça;Müdür;2020-10-16;89
+650;Merim Gül;Müdür;2021-12-09;89
+651;Zülfüye Duran;Kasiyer;2022-03-30;89
+652;Tulun Mansız;Müdür;2021-05-17;89
+653;Ildız Türk;Satış Temsilcisi;2023-03-11;89
+654;Gülgen Duran;Kasiyer;2021-12-02;89
+655;Arıpınar Dumanlı;Kasiyer;2022-11-02;89
+656;Anka Çamurcuoğlu;Müdür;2023-03-26;89
+657;Birgül Akar;Müdür;2024-05-20;89
+658;Üge Yorulmaz;Kasiyer;2023-10-30;90
+659;Firdevis Şensoy;Satış Temsilcisi;2021-01-04;90
+660;Tanbay Soylu;Satış Temsilcisi;2021-02-13;90
+661;Zoral Çetin;Kasiyer;2024-11-27;90
+662;Andiç Ergül;Satış Temsilcisi;2024-03-31;90
+663;Mehdiye Şener;Satış Temsilcisi;2022-04-07;91
+664;Kandef Akar;Kasiyer;2020-05-11;91
+665;Zebirce Türk;Satış Temsilcisi;2023-03-28;91
+666;Ebuakil İhsanoğlu;Satış Temsilcisi;2021-09-12;91
+667;Şahdiye Gül;Satış Temsilcisi;2022-11-20;91
+668;Soykut Akçay;Müdür;2022-04-29;91
+669;Mucahit Çetin;Kasiyer;2022-02-10;91
+670;Yahşikan Aksu;Müdür;2023-03-04;91
+671;Yolal Hayrioğlu;Müdür;2024-06-18;91
+672;Balca Çetin;Müdür;2021-04-18;92
+673;Börteçin Mansız;Kasiyer;2020-02-26;92
+674;Kahir Ülker;Satış Temsilcisi;2020-10-25;92
+675;Mesude Yılmaz;Müdür;2021-05-27;92
+676;İşcan Bilgin;Kasiyer;2021-05-28;92
+677;Neşrin Tarhan;Kasiyer;2021-05-23;92
+678;Fügen Bilgin;Kasiyer;2020-02-08;92
+679;Satrettin Sakarya;Müdür;2022-06-07;92
+680;Elgin Bilir;Müdür;2023-04-14;92
+681;Vacibe Tevetoğlu;Satış Temsilcisi;2020-07-15;92
+682;Özalpsan Şensoy;Kasiyer;2020-02-29;93
+683;Behrem Gülen;Kasiyer;2020-11-26;93
+684;Binışık Hayrioğlu;Kasiyer;2024-02-24;93
+685;Paye Ergül;Satış Temsilcisi;2023-05-07;93
+686;Yaşar Seven;Satış Temsilcisi;2022-11-09;93
+687;Toktuğ Türk;Satış Temsilcisi;2021-11-25;93
+688;Ünlen Akça;Satış Temsilcisi;2023-07-02;94
+689;Feyha Mansız;Kasiyer;2023-03-06;94
+690;Kasim Gül;Satış Temsilcisi;2023-06-23;94
+691;Günver Çorlu;Kasiyer;2022-03-05;94
+692;Huzuri Zengin;Satış Temsilcisi;2020-10-14;94
+693;Baba Bilgin;Kasiyer;2021-08-11;94
+694;Ceyhun İhsanoğlu;Satış Temsilcisi;2022-08-01;94
+695;Sudi Akdeniz;Müdür;2021-03-16;94
+696;Alpsü Çamurcuoğlu;Kasiyer;2022-12-30;94
+697;Çeviköz Arsoy;Müdür;2020-12-12;95
+698;Zamir Manço;Kasiyer;2023-10-12;95
+699;Başhan Manço;Kasiyer;2024-04-22;95
+700;Rohat Arsoy;Satış Temsilcisi;2024-10-28;95
+701;Asım Çetin;Kasiyer;2021-10-10;95
+702;Musafet Akdeniz;Satış Temsilcisi;2022-06-02;95
+703;Gürten Sakarya;Müdür;2023-01-10;95
+704;Afer Soylu;Satış Temsilcisi;2023-04-19;95
+705;Aliihsan Akgündüz;Satış Temsilcisi;2024-03-22;95
+706;Dorukhan İnönü;Müdür;2020-07-10;95
+707;Nabil Eraslan;Kasiyer;2021-08-04;96
+708;Kırat Eraslan;Kasiyer;2023-05-07;96
+709;Cantez Yaman;Müdür;2022-04-06;96
+710;Mucahit Duran;Satış Temsilcisi;2023-11-17;96
+711;Kifaye Karadeniz;Kasiyer;2023-06-26;96
+712;Şehreban Çorlu;Satış Temsilcisi;2023-03-25;96
+713;Gökçe Fırat;Kasiyer;2020-05-04;97
+714;Altoğan Bilgin;Satış Temsilcisi;2021-11-25;97
+715;Heyvetullah Soylu;Satış Temsilcisi;2023-01-24;97
+716;Muvaffak Sezgin;Müdür;2022-12-09;97
+717;Nasuf Şama;Kasiyer;2024-04-18;97
+718;Revza Akdeniz;Satış Temsilcisi;2020-06-05;97
+719;Efil Akar;Kasiyer;2020-06-05;98
+720;Cindoruk Aksu;Kasiyer;2022-01-29;98
+721;Eroğul Demir;Satış Temsilcisi;2022-08-07;98
+722;Leyli Soylu;Satış Temsilcisi;2024-08-10;98
+723;Tunahan Bilgin;Kasiyer;2023-08-28;98
+724;Rohat Şama;Satış Temsilcisi;2022-12-30;98
+725;Ağmur Aslan;Müdür;2024-11-19;98
+726;Türkmen Seven;Satış Temsilcisi;2023-02-13;98
+727;Vargın İhsanoğlu;Satış Temsilcisi;2022-08-17;99
+728;Sıylıhan Korutürk;Satış Temsilcisi;2023-08-11;99
+729;Müşüre Tarhan;Kasiyer;2024-07-10;99
+730;Erdogan Türk;Satış Temsilcisi;2020-09-18;99
+731;Selvi Türk;Satış Temsilcisi;2023-02-10;99
+732;Sezginbaş Gül;Kasiyer;2020-06-14;99
+733;Yurdaser Gülen;Satış Temsilcisi;2023-10-12;99
+734;Tunahan Ülker;Kasiyer;2021-01-23;99
+735;Ekber Aksu;Satış Temsilcisi;2021-11-04;100
+736;Remazan Yüksel;Satış Temsilcisi;2024-01-10;100
+737;Abdurrahman Sezgin;Satış Temsilcisi;2022-09-22;100
+738;Gülay Manço;Kasiyer;2021-08-25;100
+739;Leyli Akçay;Müdür;2021-01-31;100
+740;Sevginur Korutürk;Satış Temsilcisi;2022-12-30;100
+741;Yadigar Alemdar;Kasiyer;2022-12-05;100

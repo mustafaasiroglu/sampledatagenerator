@@ -1,0 +1,10 @@
+promotion_id;promo_name;discount_rate;start_date;end_date
+1;Bahar İndirimi;10;2025-03-01;2025-03-31
+2;Yaz Fırsatı;15;2025-07-01;2025-07-31
+3;Okula Dönüş;8;2025-09-01;2025-09-15
+4;Efsane Kasım;25;2025-11-01;2025-11-30
+5;Yılbaşı Kampanyası;20;2025-12-20;2026-01-05
+6;Sevgililer Günü;12;2025-02-10;2025-02-14
+7;Anneler Günü;10;2025-05-01;2025-05-12
+8;Babalar Günü;10;2025-06-01;2025-06-15
+10;Cyber Monday;20;2025-12-01;2025-12-01

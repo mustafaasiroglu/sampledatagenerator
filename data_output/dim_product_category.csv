@@ -1,0 +1,31 @@
+category_id;category_name;main_category_id;main_category
+1;Telefon;1;Elektronik
+2;Bilgisayar;1;Elektronik
+3;Televizyon;1;Elektronik
+4;Tablet;1;Elektronik
+5;Kulaklık;1;Elektronik
+6;Kahve Makinası;1;Elektronik
+7;Mobilya;2;Ev & Yaşam
+8;Mutfak Aletleri;2;Ev & Yaşam
+9;Dekorasyon;2;Ev & Yaşam
+10;Ev Tekstili;2;Ev & Yaşam
+11;Erkek Giyim;3;Giyim
+12;Kadın Giyim;3;Giyim
+13;Çocuk Giyim;3;Giyim
+14;Erkek Ayakkabı;4;Ayakkabı
+15;Kadın Ayakkabı;4;Ayakkabı
+16;Çocuk Ayakkabı;4;Ayakkabı
+17;Spor Ayakkabı;5;Spor & Outdoor
+18;Spor Giyim;5;Spor & Outdoor
+19;Fitness Ekipmanları;5;Spor & Outdoor
+20;Outdoor Malzemeler;5;Spor & Outdoor
+21;Kitap;6;Kitap & Kırtasiye
+22;Kırtasiye;6;Kitap & Kırtasiye
+23;Kozmetik;7;Kozmetik & Kişisel Bakım
+24;Kişisel Bakım;7;Kozmetik & Kişisel Bakım
+25;Çekirdek Kahve;8;Gıda
+26;Atıştırmalık;8;Gıda
+27;İçecek;8;Gıda
+28;Boya;9;Yapı Market
+29;El Aletleri;9;Yapı Market
+30;Bahçe Malzemeleri;9;Yapı Market

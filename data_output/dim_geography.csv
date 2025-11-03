@@ -1,0 +1,82 @@
+city_id;region;city;population
+1;Akdeniz Bölgesi;Adana;2201670
+2;Güneydoğu Anadolu Bölgesi;Adıyaman;610484
+3;Ege Bölgesi;Afyonkarahisar;714523
+4;Doğu Anadolu Bölgesi;Ağrı;542255
+5;Karadeniz Bölgesi;Amasya;326351
+6;İç Anadolu Bölgesi;Ankara;5346518
+7;Akdeniz Bölgesi;Antalya;2328555
+8;Karadeniz Bölgesi;Artvin;168068
+9;Ege Bölgesi;Aydın;1068260
+10;Marmara Bölgesi;Balıkesir;1196176
+11;Marmara Bölgesi;Bilecik;218297
+12;Doğu Anadolu Bölgesi;Bingöl;269560
+13;Doğu Anadolu Bölgesi;Bitlis;341225
+14;Karadeniz Bölgesi;Bolu;299896
+15;Akdeniz Bölgesi;Burdur;261401
+16;Marmara Bölgesi;Bursa;2901396
+17;Marmara Bölgesi;Çanakkale;519793
+18;İç Anadolu Bölgesi;Çankırı;183880
+19;Karadeniz Bölgesi;Çorum;527863
+20;Ege Bölgesi;Denizli;1005687
+21;Güneydoğu Anadolu Bölgesi;Diyarbakır;1673119
+22;Marmara Bölgesi;Edirne;401701
+23;Doğu Anadolu Bölgesi;Elazığ;578789
+24;Doğu Anadolu Bölgesi;Erzincan;226032
+25;Doğu Anadolu Bölgesi;Erzurum;762021
+26;İç Anadolu Bölgesi;Eskişehir;844842
+27;Güneydoğu Anadolu Bölgesi;Gaziantep;1974244
+28;Karadeniz Bölgesi;Giresun;444467
+29;Karadeniz Bölgesi;Gümüşhane;172034
+30;Doğu Anadolu Bölgesi;Hakkari;267813
+31;Akdeniz Bölgesi;Hatay;1555165
+32;Akdeniz Bölgesi;Isparta;427324
+33;Akdeniz Bölgesi;Mersin;1773852
+34;Marmara Bölgesi;İstanbul;14804116
+35;Ege Bölgesi;İzmir;4223545
+36;Doğu Anadolu Bölgesi;Kars;289786
+37;Karadeniz Bölgesi;Kastamonu;376945
+38;İç Anadolu Bölgesi;Kayseri;1358980
+39;Marmara Bölgesi;Kırklareli;351684
+40;İç Anadolu Bölgesi;Kırşehir;229975
+41;Marmara Bölgesi;Kocaeli;1830772
+42;İç Anadolu Bölgesi;Konya;2161303
+43;Ege Bölgesi;Kütahya;573642
+44;Doğu Anadolu Bölgesi;Malatya;781305
+45;Ege Bölgesi;Manisa;1396945
+46;Akdeniz Bölgesi;Kahramanmaraş;1112634
+47;Güneydoğu Anadolu Bölgesi;Mardin;796237
+48;Ege Bölgesi;Muğla;923773
+49;Doğu Anadolu Bölgesi;Muş;406501
+50;İç Anadolu Bölgesi;Nevşehir;290895
+51;İç Anadolu Bölgesi;Niğde;351468
+52;Karadeniz Bölgesi;Ordu;750588
+53;Karadeniz Bölgesi;Rize;331048
+54;Marmara Bölgesi;Sakarya;976948
+55;Karadeniz Bölgesi;Samsun;1295927
+56;Güneydoğu Anadolu Bölgesi;Siirt;322664
+57;Karadeniz Bölgesi;Sinop;205478
+58;İç Anadolu Bölgesi;Sivas;621224
+59;Marmara Bölgesi;Tekirdağ;972875
+60;Karadeniz Bölgesi;Tokat;602662
+61;Karadeniz Bölgesi;Trabzon;779379
+62;Doğu Anadolu Bölgesi;Tunceli;82193
+63;Güneydoğu Anadolu Bölgesi;Şanlıurfa;1940627
+64;Ege Bölgesi;Uşak;358736
+65;Doğu Anadolu Bölgesi;Van;1100190
+66;İç Anadolu Bölgesi;Yozgat;421041
+67;Karadeniz Bölgesi;Zonguldak;597524
+68;İç Anadolu Bölgesi;Aksaray;396673
+69;Karadeniz Bölgesi;Bayburt;90154
+70;İç Anadolu Bölgesi;Karaman;245610
+71;İç Anadolu Bölgesi;Kırıkkale;277984
+72;Güneydoğu Anadolu Bölgesi;Batman;576899
+73;Güneydoğu Anadolu Bölgesi;Şırnak;483788
+74;Karadeniz Bölgesi;Bartın;192389
+75;Doğu Anadolu Bölgesi;Ardahan;98335
+76;Doğu Anadolu Bölgesi;Iğdır;192785
+77;Marmara Bölgesi;Yalova;241665
+78;Karadeniz Bölgesi;Karabük;242347
+79;Güneydoğu Anadolu Bölgesi;Kilis;130825
+80;Akdeniz Bölgesi;Osmaniye;522175
+81;Karadeniz Bölgesi;Düzce;370371

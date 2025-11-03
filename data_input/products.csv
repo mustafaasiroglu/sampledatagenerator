@@ -1,0 +1,194 @@
+id;main_category;category_name;title;brand;price;discount_price;description
+1;Elektronik;Telefon;Moon S24 Ultra;Moon;12000;11000;Moon'un en yeni akıllı telefonu, gelişmiş özelliklerle.
+2;Elektronik;Telefon;Ohone 18 Pro;Ohone;15000;14000;Ohone'un en yeni model akıllı telefonu, üstün performans ve kamera.
+3;Elektronik;Telefon;Axel 8;Axel;8000;7500;Axel'in uygun fiyatlı akıllı telefonu, günlük kullanım için ideal.
+4;Elektronik;Telefon;Peria 1 II;Peria;13000;12500;Peria'nın profesyonel serisi telefonu, fotoğrafçılık için mükemmel.
+5;Elektronik;Telefon;Fin X7;Fin;9000;8500;Fin'in güçlü ve şık tasarımlı akıllı telefonu.
+6;Elektronik;Telefon;Ni 14;Ni;11000;10500;Ni'nin yeni nesil akıllı telefonu, hızlı ve güvenilir.
+7;Elektronik;Telefon;P60;TechPro;9500;9000;P60'ın kompakt ve kullanışlı akıllı telefonu.
+8;Elektronik;Telefon;Ophone 20 Pro;Ophone;999;899;Ophone'un en yeni modeli, üstün performans ve kamera.
+9;Elektronik;Bilgisayar;BlinkPad X1 UltraBook;BlinkPad;20000;18000;BlinkPad'in en yeni UltraBook modeli, hafif ve güçlü.
+10;Elektronik;Bilgisayar;MekBook Pro M2;MekBook;25000;23000;MekBook'un profesyonel serisi, yaratıcı işler için ideal.
+11;Elektronik;Bilgisayar;Lavilion Intel i7;Lavilion;15000;14000;Lavilion'un hızlı ve güvenilir dizüstü bilgisayarı.
+12;Elektronik;Bilgisayar;Inspiron AMD Ryzen 7;Inspiron;18000;17000;Inspiron'un güçlü performans sunan modeli.
+13;Elektronik;Bilgisayar;KenBook Intel i9;KenBook;30000;28000;KenBook'un üst düzey dizüstü bilgisayarı, oyun ve iş için.
+14;Elektronik;Bilgisayar;Pegion M3;Pegion;22000;20000;Pegion'un yeni nesil dizüstü bilgisayarı.
+15;Elektronik;Bilgisayar;Nurface Pro GTX 4070;Nurface;35000;33000;Nurface'un profesyonel grafik kartlı dizüstü bilgisayarı.
+16;Elektronik;Televizyon;"ViewSonic 55"" 4K Smart TV";ViewSonic;8000;7500;ViewSonic'in 55 inç 4K akıllı televizyonu, mükemmel görüntü kalitesi.
+17;Elektronik;Televizyon;"TXL 65"" QLED TV";TXL;12000;11000;TXL'in 65 inç QLED televizyonu, canlı renkler ve derin siyahlar.
+18;Elektronik;Televizyon;"Famsung 50"" Crystal UHD TV";Famsung;7000;6500;Famsung'un 50 inç Crystal UHD televizyonu, net ve parlak görüntüler.
+19;Elektronik;Televizyon;"LG 75"" OLED TV";LG;20000;19000;LG'nin 75 inç OLED televizyonu, üstün kontrast ve renk doğruluğu.
+20;Elektronik;Televizyon;"Pory 55"" Bravia XR TV";Pory;15000;14000;Pory'nin Bravia XR serisi televizyonu, gerçekçi görüntü deneyimi.
+21;Elektronik;Tablet;"XPad Pro 12.9"" Wi-Fi + Cellular";XPad;15000;14000;XPad'in en yeni Pro modeli, güçlü performans ve taşınabilirlik.
+22;Elektronik;Tablet;"Moon Tab 11"" Wi-Fi";Moon;8000;7500;Moon Tab'in kompakt ve kullanışlı tableti.
+23;Elektronik;Tablet;"NatePad 10.5"" Wi-Fi + Cellular";NatePad;10000;9500;NatePad'in çok yönlü tableti, iş ve eğlence için ideal.
+24;Elektronik;Tablet;"Nurface Go 10"" Wi-Fi";Nurface;7000;6500;Nurface'un hafif ve taşınabilir tableti.
+25;Elektronik;Tablet;Tab P11 Pro Wi-Fi + Cellular;TabPro;12000;11000;Tab P11 Pro'nun yüksek performanslı tableti.
+26;Elektronik;Tablet;"Nire HD 8"" Wi-Fi";Nire;5000;4500;Nire'nin uygun fiyatlı HD tableti.
+27;Elektronik;Kulaklık;KulakPods Kablosuz Noise Cancelling;KulakPods;2000;1800;KulakPods'un kablosuz kulaklığı, üstün ses kalitesi ve gürültü engelleme.
+28;Elektronik;Kulaklık;WH-1000XM5 Bluetooth Bass Boost;SonySound;2500;2300;WH-1000XM5'in kablosuz kulaklığı, derin bas ve net ses.
+29;Elektronik;Kulaklık;QuietKomfort USB-C Studio;QuietKomfort;3000;2800;QuietKomfort'un profesyonel kulaklığı, stüdyo kalitesinde ses.
+30;Elektronik;Kulaklık;Buds Pro 3.5mm Sport;BudsPro;1500;1300;Buds Pro'nun spor kulaklığı, rahat ve güvenli kullanım.
+31;Elektronik;Kulaklık;FreeBuds Bluetooth Hi-Fi;FreeBuds;1800;1600;FreeBuds'un yüksek kaliteli kablosuz kulaklığı.
+32;Elektronik;Kulaklık;Elite Kablosuz Gaming;EliteAudio;2200;2000;Elite'in oyun kulaklığı, net ses ve mikrofon performansı.
+33;Elektronik;Kahve Makinası;BrewMaster x10;BrewMaster;3000;2500;BrewMaster x10, zengin aromalı kahveler için idealdir.
+34;Elektronik;Kahve Makinası;CoffeePro 2;CoffeePro;4000;3500;CoffeePro 2, hızlı ısıtma özelliği ile dikkat çeker.
+35;Elektronik;Kahve Makinası;EspressoTech 3;EspressoTech;5000;4500;EspressoTech 3, şık tasarımı ve kullanımı kolay arayüzü ile öne çıkar.
+36;Elektronik;Kahve Makinası;BaristaPlus 4;BaristaPlus;6000;5500;BaristaPlus 4, profesyonel barista kalitesinde kahve yapar.
+37;Elektronik;Kahve Makinası;LatteArt 5;LatteArt;7000;6500;LatteArt 5, süt köpürtme özelliği ile latte ve cappuccino yapar.
+38;Ev & Yaşam;Mobilya;Kanepe Takımı Modern;HomeLux;8000;7500;Modern tasarımlı üçlü kanepe takımı, rahat ve şık.
+39;Ev & Yaşam;Mobilya;Yemek Masası Ahşap;WoodCraft;5000;4500;Doğal ahşap yemek masası, 6 kişilik, dayanıklı yapı.
+40;Ev & Yaşam;Mobilya;Yatak Odası Takımı;DreamSpace;15000;14000;Komple yatak odası takımı, gardırop, yatak ve komodin dahil.
+41;Ev & Yaşam;Mobilya;TV Ünitesi Beyaz;ModernHome;3000;2800;Modern beyaz TV ünitesi, çekmeceli ve raflı.
+42;Ev & Yaşam;Mobilya;Çalışma Masası Ergonomik;OfficeComfort;4000;3700;Ergonomik tasarımlı çalışma masası, ev ofisi için ideal.
+43;Ev & Yaşam;Mobilya;Kitaplık Ahşap;BookHaven;2500;2200;5 raflı ahşap kitaplık, geniş depolama alanı.
+44;Ev & Yaşam;Mutfak Aletleri;Blender Seti Professional;BlendTech;1500;1300;Yüksek güçlü blender seti, smoothie ve çorba için ideal.
+45;Ev & Yaşam;Mutfak Aletleri;Tost Makinesi 4 Dilim;ToastMaster;800;700;4 dilim tost yapabilen, ayarlanabilir kızartma dereceli.
+46;Ev & Yaşam;Mutfak Aletleri;Mikser Stand;MixPro;2000;1800;Güçlü stand mikser, hamur yoğurma ve karıştırma için.
+47;Ev & Yaşam;Mutfak Aletleri;Fritöz Hava;AirFry;1200;1000;Sağlıklı pişirme için hava fritözü, yağsız kızartma.
+48;Ev & Yaşam;Mutfak Aletleri;Kahve Değirmeni Elektrikli;GrindMaster;600;500;Elektrikli kahve değirmeni, taze çekilmiş kahve için.
+49;Ev & Yaşam;Mutfak Aletleri;Mutfak Robotu Çok Fonksiyonlu;KitchenPro;3000;2700;Çok fonksiyonlu mutfak robotu, doğrama ve karıştırma.
+50;Ev & Yaşam;Dekorasyon;Duvar Saati Modern;TimeArt;300;250;Modern tasarımlı duvar saati, sessiz çalışma.
+51;Ev & Yaşam;Dekorasyon;Vazo Seramik Büyük;CeramicStyle;400;350;Büyük boy seramik vazo, dekoratif ve fonksiyonel.
+52;Ev & Yaşam;Dekorasyon;Mum Seti Aromali;ScentHome;200;180;Aromali mum seti, rahatlatıcı lavanta kokusu.
+53;Ev & Yaşam;Dekorasyon;Tablo Çerçeveli Manzara;ArtFrame;800;700;Çerçeveli manzara tablosu, salon dekorasyonu için.
+54;Ev & Yaşam;Dekorasyon;Ayna Dekoratif Yuvarlak;MirrorDesign;600;550;Yuvarlak dekoratif ayna, antik görünümlü çerçeve.
+55;Ev & Yaşam;Dekorasyon;Saksı Seti 3'lü;PlantStyle;150;130;3'lü seramik saksı seti, iç mekan bitkileri için.
+56;Ev & Yaşam;Ev Tekstili;Yatak Örtüsü Çift Kişilik;SleepComfort;800;700;Çift kişilik yatak örtüsü, %100 pamuk, yumuşak dokulu.
+57;Ev & Yaşam;Ev Tekstili;Havlu Seti 6 Parça;TowelLux;600;500;6 parça havlu seti, banyo ve el havlusu dahil.
+58;Ev & Yaşam;Ev Tekstili;Perde Takımı Blackout;WindowStyle;1200;1000;Blackout perde takımı, ışık geçirmeyen kalın kumaş.
+59;Ev & Yaşam;Ev Tekstili;Yastık Seti Ortopedik;ErgoSleep;400;350;Ortopedik yastık seti, boyun ve baş desteği.
+60;Ev & Yaşam;Ev Tekstili;Battaniye Polar Çift Kişilik;WarmNights;300;250;Çift kişilik polar battaniye, sıcak ve yumuşak.
+61;Ev & Yaşam;Ev Tekstili;Halı Modern Desenli;FloorArt;1500;1300;Modern desenli halı, salon ve yatak odası için.
+62;Giyim;Erkek Giyim;Gömlek Klasik Beyaz;ManStyle;200;180;Klasik beyaz erkek gömleği, iş ve özel günler için.
+63;Giyim;Erkek Giyim;Pantolon Kumaş Lacivert;ClassicWear;400;350;Lacivert kumaş pantolon, şık ve rahat kesim.
+64;Giyim;Erkek Giyim;Ceket Spor Siyah;UrbanFit;800;700;Siyah spor ceket, günlük kullanım için ideal.
+65;Giyim;Erkek Giyim;Tişört Basic 3'lü Set;BasicLine;150;130;3'lü basic tişört seti, %100 pamuk, rahat kesim.
+66;Giyim;Erkek Giyim;Kazak Yün Gri;WoolWarm;500;450;Gri yün kazak, soğuk havalar için sıcak tutucu.
+67;Giyim;Erkek Giyim;Jean Pantolon Slim Fit;DenimStyle;300;270;Slim fit jean pantolon, modern kesim ve dayanıklı kumaş.
+68;Giyim;Kadın Giyim;Elbise Günlük Çiçekli;FloralChic;350;300;Çiçek desenli günlük elbise, yazlık ve rahat.
+69;Giyim;Kadın Giyim;Bluz Şifon Beyaz;ElegantWear;250;220;Beyaz şifon bluz, şık ve hafif kumaş.
+70;Giyim;Kadın Giyim;Etek Kalem Siyah;OfficeLady;200;180;Siyah kalem etek, iş ve özel günler için.
+71;Giyim;Kadın Giyim;Pantolon Yüksek Bel;TrendyFit;400;350;Yüksek bel pantolon, modern ve rahat kesim.
+72;Giyim;Kadın Giyim;Hırka Uzun Kollu;CozyStyle;300;270;Uzun kollu hırka, sonbahar ve kış için ideal.
+73;Giyim;Kadın Giyim;Ceket Blazer Lacivert;PowerSuit;600;550;Lacivert blazer ceket, profesyonel görünüm için.
+74;Giyim;Çocuk Giyim;Tişört Çocuk Renkli;KidsFun;80;70;Renkli çocuk tişörtü, yumuşak pamuklu kumaş.
+75;Giyim;Çocuk Giyim;Pantolon Çocuk Kot;JuniorDenim;120;100;Çocuk kot pantolon, oyun ve günlük kullanım için.
+76;Giyim;Çocuk Giyim;Elbise Kız Çocuk Prenses;PrincessStyle;200;180;Prenses elbisesi, özel günler için şık tasarım.
+77;Giyim;Çocuk Giyim;Sweatshirt Çocuk Kapüşonlu;ActiveKids;150;130;Kapüşonlu çocuk sweatshirt, sıcak ve rahat.
+78;Giyim;Çocuk Giyim;Şort Çocuk Yaz;KidsFun;60;50;Yaz şortu, serin ve rahat kumaş.
+79;Giyim;Çocuk Giyim;Pijama Takımı Çocuk;SweetDreams;100;90;Çocuk pijama takımı, yumuşak ve nefes alabilir.
+80;Giyim;Çocuk Giyim;Tulum Çocuk;JuniorDenim;150;130;Rahat bir tulum, oyun ve günlük kullanım için idealdir.
+81;Giyim;Çocuk Giyim;Mont Kışlık Çocuk;WarmKids;300;270;Kışlık çocuk montu, soğuk havalar için sıcak tutar.
+82;Giyim;Çocuk Giyim;Ayakkabı Spor Çocuk;ActiveKids;200;180;Çocuk spor ayakkabısı, rahat ve dayanıklı.
+83;Ayakkabı;Erkek Ayakkabı;Ayakkabı Klasik Deri;LeatherLux;800;700;Klasik deri erkek ayakkabısı, iş ve özel günler için.
+84;Ayakkabı;Erkek Ayakkabı;Spor Ayakkabı Koşu;SummerStep;600;500;Koşu ayakkabısı, hafif ve destekleyici taban.
+85;Ayakkabı;Erkek Ayakkabı;Bot Kış Su Geçirmez;WinterGuard;1000;900;Su geçirmez kış botu, soğuk havalar için ideal.
+86;Ayakkabı;Erkek Ayakkabı;Sandalet Yazlık Deri;SummerStep;400;350;Deri yazlık sandalet, rahat ve nefes alabilir.
+87;Ayakkabı;Erkek Ayakkabı;Loafer Casual Kahve;CasualStyle;700;650;Kahverengi casual loafer, günlük şıklık için.
+88;Ayakkabı;Erkek Ayakkabı;Sneaker Beyaz;UrbanWalk;500;450;Beyaz sneaker, modern tasarım ve rahat kullanım.
+89;Ayakkabı;Kadın Ayakkabı;Topuklu Ayakkabı Siyah;HeelChic;400;350;Siyah topuklu ayakkabı, şık ve rahat taban.
+90;Ayakkabı;Kadın Ayakkabı;Babet Günlük Bej;ComfortDaily;250;220;Bej renk günlük babet, rahat ve zarif.
+91;Ayakkabı;Kadın Ayakkabı;Bot Çizme Uzun;BootStyle;800;700;Uzun çizme, sonbahar ve kış için şık.
+92;Ayakkabı;Kadın Ayakkabı;Sandalet Topuklu Yazlık;SummerHeel;300;270;Yazlık topuklu sandalet, hafif ve rahat.
+93;Ayakkabı;Kadın Ayakkabı;Spor Ayakkabı Kadın;ActiveWoman;500;450;Kadın spor ayakkabısı, günlük aktiviteler için.
+94;Ayakkabı;Kadın Ayakkabı;Stiletto Gece;NightGlam;600;550;Gece stiletto, özel günler için zarif tasarım.
+95;Ayakkabı;Çocuk Ayakkabı;Spor Ayakkabı Çocuk;KidsActive;200;180;Çocuk spor ayakkabısı, oyun ve koşu için ideal.
+96;Ayakkabı;Çocuk Ayakkabı;Sandalet Çocuk Yazlık;SummerKids;120;100;Yazlık çocuk sandaleti, rahat ve güvenli.
+97;Ayakkabı;Çocuk Ayakkabı;Bot Çocuk Kış;WarmSteps;300;270;Kış botu, sıcak ve su geçirmez.
+98;Ayakkabı;Çocuk Ayakkabı;Babet Kız Çocuk;GirlStyle;150;130;Kız çocuk babeti, okul ve günlük kullanım için.
+99;Ayakkabı;Çocuk Ayakkabı;Ayakkabı Okul Siyah;SchoolSafe;180;160;Siyah okul ayakkabısı, dayanıklı ve rahat.
+100;Ayakkabı;Çocuk Ayakkabı;Sneaker Çocuk Renkli;FunSteps;220;200;Renkli çocuk sneaker, eğlenceli tasarım.
+101;Spor & Outdoor;Spor Ayakkabı;Koşu Ayakkabısı Nike;Nike;1200;1000;Nike koşu ayakkabısı, hafif ve destekleyici.
+102;Spor & Outdoor;Spor Ayakkabı;Basketbol Ayakkabısı;ProSport;1500;1300;Basketbol ayakkabısı, yüksek bilekli ve güçlü.
+103;Spor & Outdoor;Spor Ayakkabı;Tenis Ayakkabısı;CourtMaster;800;700;Tenis ayakkabısı, kort sporları için özel taban.
+104;Spor & Outdoor;Spor Ayakkabı;Futbol Krampon;GoalKicker;600;500;Futbol krampon, çim sahalar için özel tasarım.
+105;Spor & Outdoor;Spor Ayakkabı;Yürüyüş Ayakkabısı;TrailWalker;900;800;Yürüyüş ayakkabısı, doğa sporları için dayanıklı.
+106;Spor & Outdoor;Spor Ayakkabı;Cross Training;FitPro;700;650;Cross training ayakkabısı, çok amaçlı kullanım.
+107;Spor & Outdoor;Spor Giyim;Eşofman Takımı;ActiveWear;400;350;Eşofman takımı, antrenman ve günlük spor için.
+108;Spor & Outdoor;Spor Giyim;Spor Tişört Nefes Alan;BreathTech;150;130;Nefes alan spor tişörtü, hızlı kuruma özelliği.
+109;Spor & Outdoor;Spor Giyim;Şort Spor Erkek;SportFit;100;90;Erkek spor şortu, koşu ve antrenman için.
+110;Spor & Outdoor;Spor Giyim;Tayt Kadın Spor;FlexWoman;200;180;Kadın spor taytı, yoga ve fitness için ideal.
+111;Spor & Outdoor;Spor Giyim;Sweatshirt Kapüşonlu;WarmUp;300;270;Kapüşonlu spor sweatshirt, ısınma için.
+112;Spor & Outdoor;Spor Giyim;Spor Sütyeni;SupportMax;120;100;Spor sütyeni, destekleyici ve rahat.
+113;Spor & Outdoor;Fitness Ekipmanları;Dambıl Seti Ayarlanabilir;PowerLift;800;700;Ayarlanabilir dambıl seti, ev fitness için.
+114;Spor & Outdoor;Fitness Ekipmanları;Yoga Matı Anti-Slip;YogaFlow;150;130;Anti-slip yoga matı, kalın ve dayanıklı.
+115;Spor & Outdoor;Fitness Ekipmanları;Direnç Bandı Seti;FlexBand;100;90;Direnç bandı seti, güçlendirme egzersizleri için.
+116;Spor & Outdoor;Fitness Ekipmanları;Kettlebell 16kg;IronGrip;300;270;16kg kettlebell, fonksiyonel antrenman için.
+117;Spor & Outdoor;Fitness Ekipmanları;Ab Wheel Karın Kası;CorePro;80;70;Karın kası çalıştırma aleti, kompakt tasarım.
+118;Spor & Outdoor;Fitness Ekipmanları;Foam Roller Masaj;RecoveryPlus;200;180;Foam roller, kas gevşetme ve masaj için.
+119;Spor & Outdoor;Outdoor Malzemeler;Çadır 4 Kişilik;CampMaster;1200;1000;4 kişilik kamp çadırı, su geçirmez ve dayanıklı.
+120;Spor & Outdoor;Outdoor Malzemeler;Uyku Tulumu;SleepOut;400;350;Uyku tulumu, soğuk hava koruması.
+121;Spor & Outdoor;Outdoor Malzemeler;Sırt Çantası 50L;TrekPro;800;700;50 litre sırt çantası, uzun yürüyüşler için.
+122;Spor & Outdoor;Outdoor Malzemeler;Kamp Sandalyesi;RelaxCamp;200;180;Katlanabilir kamp sandalyesi, hafif ve rahat.
+123;Spor & Outdoor;Outdoor Malzemeler;Termos 1 Litre;ThermoKeep;150;130;1 litre termos, sıcaklığı uzun süre korur.
+124;Spor & Outdoor;Outdoor Malzemeler;El Feneri LED;BrightPath;100;90;LED el feneri, güçlü ışık ve uzun pil ömrü.
+125;Kitap & Kırtasiye;Kitap;Roman - Aşk ve Gurur;ClassicBooks;50;45;Jane Austen'ın klasik romanı, aşk ve toplum eleştirisi.
+126;Kitap & Kırtasiye;Kitap;Bilim Kurgu - Dune;SciFiPress;80;70;Frank Herbert'in efsanevi bilim kurgu eseri.
+127;Kitap & Kırtasiye;Kitap;Tarih - Osmanlı İmparatorluğu;HistoryPublish;120;100;Osmanlı İmparatorluğu'nun kapsamlı tarihi.
+128;Kitap & Kırtasiye;Kitap;Kişisel Gelişim - Düşünce Gücü;MindGrowth;60;50;Pozitif düşünce ve kişisel gelişim rehberi.
+129;Kitap & Kırtasiye;Kitap;Çocuk Kitabı - Masal Dünyası;KidsReading;30;25;Klasik masalların renkli çocuk kitabı.
+130;Kitap & Kırtasiye;Kitap;Psikoloji - İnsan Davranışları;PsychPress;90;80;İnsan psikolojisi ve davranış analizi.
+131;Kitap & Kırtasiye;Kırtasiye;Kalem Seti Renkli 12'li;ColorWrite;25;20;12 renk kalem seti, çizim ve yazı için.
+132;Kitap & Kırtasiye;Kırtasiye;Defter A4 Spiralli;NoteMaster;15;12;A4 spiralli defter, not almak için ideal.
+133;Kitap & Kırtasiye;Kırtasiye;Silgi Beyaz 6'lı Paket;ErasePro;10;8;6'lı beyaz silgi paketi, temiz silme.
+134;Kitap & Kırtasiye;Kırtasiye;Cetvel Plastik 30cm;MeasureIt;8;6;30cm plastik cetvel, ölçüm ve çizim için.
+135;Kitap & Kırtasiye;Kırtasiye;Dosya Plastik A4;FileKeep;12;10;A4 plastik dosya, belge saklama için.
+136;Kitap & Kırtasiye;Kırtasiye;Yapıştırıcı Stick;GlueStick;18;15;Yapıştırıcı stick, temiz ve pratik kullanım.
+137;Kozmetik & Kişisel Bakım;Kozmetik;Fondöten Doğal Ton;BeautyBase;150;130;Doğal ton fondöten, uzun süre kalıcı.
+138;Kozmetik & Kişisel Bakım;Kozmetik;Ruj Mat Kırmızı;LipPerfect;80;70;Mat kırmızı ruj, yoğun renk ve uzun süre kalıcı.
+139;Kozmetik & Kişisel Bakım;Kozmetik;Maskara Siyah;LashMaxx;100;90;Siyah maskara, hacim veren ve suya dayanıklı.
+140;Kozmetik & Kişisel Bakım;Kozmetik;Göz Farı Paleti;EyeColors;200;180;Çok renkli göz farı paleti, gündüz ve gece makyajı için.
+141;Kozmetik & Kişisel Bakım;Kozmetik;Allık Pembe;BlushGlow;120;100;Pembe allık, doğal bir parlaklık verir.
+142;Kozmetik & Kişisel Bakım;Kozmetik;Kapatıcı Stick;CoverUp;90;80;Kapatıcı stick, leke ve göz altı morlukları için.
+143;Kozmetik & Kişisel Bakım;Kişisel Bakım;Şampuan Onarıcı;HairCare;60;50;Onarıcı şampuan, zarar görmüş saçlar için.
+144;Kozmetik & Kişisel Bakım;Kişisel Bakım;Duş Jeli Nemlendirici;BodyFresh;40;35;Nemlendirici duş jeli, yumuşak cilt için.
+145;Kozmetik & Kişisel Bakım;Kişisel Bakım;Diş Macunu Beyazlatıcı;SmileBright;25;20;Beyazlatıcı diş macunu, diş sağlığı için.
+146;Kozmetik & Kişisel Bakım;Kişisel Bakım;Krem El ve Vücut;SoftSkin;50;45;El ve vücut kremi, derin nemlendirme.
+147;Kozmetik & Kişisel Bakım;Kişisel Bakım;Deodorant 48 Saat;FreshGuard;30;25;48 saat etkili deodorant, ter ve koku koruması.
+148;Kozmetik & Kişisel Bakım;Kişisel Bakım;Parfüm Kadın 50ml;FragranceLux;300;270;Kadın parfümü, çiçeksi ve fresh koku.
+149;Gıda;Çekirdek Kahve;Arabica Kahve Çekirdeği;CoffeePure;80;70;Premium Arabica kahve çekirdeği, zengin aroma.
+150;Gıda;Çekirdek Kahve;Espresso Blend;EspressoGold;100;90;Espresso için özel harman, yoğun tat.
+151;Gıda;Çekirdek Kahve;Decaf Kahve Çekirdeği;DecafChoice;90;80;Kafeinsiz kahve çekirdeği, gece içimi için.
+152;Gıda;Çekirdek Kahve;Colombian Kahve;ColombianRoast;120;100;Kolombiya'dan özel kahve çekirdeği.
+153;Gıda;Çekirdek Kahve;Ethiopian Kahve;EthiopianBean;150;130;Etiyopya kahve çekirdeği, meyve notaları.
+154;Gıda;Çekirdek Kahve;Turkish Coffee;TurkishTradition;70;60;Geleneksel Türk kahvesi çekirdeği.
+155;Gıda;Çekirdek Kahve;Mocha Blend;MochaMagic;110;95;Mocha aromalı kahve çekirdeği, çikolata notaları.
+156;Gıda;Atıştırmalık;Çikolata Bitter %70;ChocoDelight;25;20;%70 kakao bitter çikolata, sağlıklı atıştırmalık.
+157;Gıda;Atıştırmalık;Kuruyemiş Karışığı;NutMix;40;35;Karışık kuruyemiş, badem, ceviz, fındık.
+158;Gıda;Atıştırmalık;Granola Bar;HealthyBite;15;12;Sağlıklı granola bar, tahıl ve meyveli.
+159;Gıda;Atıştırmalık;Patlamış Mısır;PopCorn;10;8;Tuzlu patlamış mısır, doğal lezzet.
+160;Gıda;Atıştırmalık;Kuru Meyve;DriedFruit;30;25;Karışık kuru meyve, vitamin açısından zengin.
+161;Gıda;Atıştırmalık;Protein Bar;PowerProtein;35;30;Yüksek protein bar, spor sonrası için ideal.
+162;Gıda;İçecek;Meyve Suyu %100 Doğal;FreshJuice;18;15;%100 doğal meyve suyu, koruyucu maddesiz.
+163;Gıda;İçecek;Gazlı İçecek Kola;ColaDrink;8;6;Klasik kola, serinletici ve lezzetli.
+164;Gıda;İçecek;Su 1.5 Litre;PureWater;3;2;Doğal kaynak suyu, 1.5 litre şişe.
+165;Gıda;İçecek;Çay Bergamot;TeaTime;25;20;Bergamot aromalı çay, rahatlama için ideal.
+166;Gıda;İçecek;Enerji İçeceği;EnergyBoost;12;10;Enerji içeceği, yorgunluk giderici.
+167;Gıda;İçecek;Bitki Çayı Karışık;HerbalTea;30;25;Karışık bitki çayı, sağlık için faydalı.
+168;Yapı Market;Boya;Duvar Boyası Beyaz 15L;PaintPro;200;180;15 litre beyaz duvar boyası, örtücü ve kalıcı.
+169;Yapı Market;Boya;Ahşap Boyası Su Bazlı;BrushDuo;150;130;Su bazlı ahşap boyası, çevre dostu formül.
+170;Yapı Market;Boya;Astar Boya Universal;BrushDuo;120;100;Universal astar boya, tüm yüzeyler için.
+171;Yapı Market;Boya;Sprey Boya Siyah;SprayQuick;50;45;Siyah sprey boya, metal ve ahşap için.
+172;Yapı Market;Boya;Fırça Seti 5'li;BrushDuo;80;70;5'li boya fırçası seti, farklı boyutlarda.
+173;Yapı Market;Boya;Rulo Boya Seti;RollPaint;60;50;Boya rulosu seti, hızlı ve düzgün boyama.
+174;Yapı Market;Boya;Maskeleme Bandı;BrushDuo;20;15;Boya yaparken hassas kenarlar için maskeleme bandı.
+175;Yapı Market;Boya;Boya Fırçası 2'li;BrushDuo;30;25;2'li boya fırçası seti, farklı boyutlarda.
+176;Yapı Market;Boya;Rulo Fırça;RollBrush;40;35;Rulo fırça, geniş yüzeyler için idealdir.
+177;Yapı Market;Boya;Boya Kabı Plastik;PaintTray;15;10;Plastik boya kabı, rulo ve fırça ile kullanım için.
+178;Yapı Market;Boya;Boya Fırçası 2'li;BrushDuo;30;25;2'li boya fırçası seti, farklı boyutlarda.
+179;Yapı Market;Boya;Rulo Fırça;RollBrush;40;35;Rulo fırça, geniş yüzeyler için idealdir.
+180;Yapı Market;Boya;Boya Kabı Plastik;PaintTray;15;10;Plastik boya kabı, rulo ve fırça ile kullanım için.
+181;Yapı Market;Boya;Boya Fırçası 2'li;BrushDuo;30;25;2'li boya fırçası seti, farklı boyutlarda.
+182;Yapı Market;El Aletleri;Tornavida Seti 20 Parça;ToolMaster;150;130;20 parça tornavida seti, farklı uç tipleri.
+183;Yapı Market;El Aletleri;Çekiç 500gr;HammerPro;80;70;500 gram çekiç, sağlam sap ve dayanıklı baş.
+184;Yapı Market;El Aletleri;Pense Seti 3'lü;GripTool;120;100;3'lü pense seti, farklı boyut ve tipte.
+185;Yapı Market;El Aletleri;Metre 5m;MeasurePro;40;35;5 metre şerit metre, ölçüm için ideal.
+186;Yapı Market;El Aletleri;Testere Ahşap;SawCut;100;90;Ahşap kesme testeresi, keskin diş yapısı.
+187;Yapı Market;El Aletleri;Matkap Ucu Seti;DrillBits;60;50;Matkap ucu seti, metal ve ahşap için.
+188;Yapı Market;Bahçe Malzemeleri;Kürek Bahçe;GardenDig;80;70;Bahçe küreği, toprağı kazmak ve taşımak için.
+189;Yapı Market;Bahçe Malzemeleri;Hortum 20m;WaterFlow;150;130;20 metre bahçe hortumu, esnek ve dayanıklı.
+190;Yapı Market;Bahçe Malzemeleri;Gübre Organik 10kg;OrganicGrow;100;90;10kg organik gübre, bitkiler için besleyici.
+191;Yapı Market;Bahçe Malzemeleri;Tohum Paket Çiçek;FlowerSeeds;25;20;Karışık çiçek tohumu paketi, renkli bahçe için.
+192;Yapı Market;Bahçe Malzemeleri;Makas Budama;PruneSharp;120;100;Budama makası, dal ve yaprak kesimi için.
+193;Yapı Market;Bahçe Malzemeleri;Saksı Plastik 30cm;PlantPot;40;35;30cm plastik saksı, büyük bitkiler için.
