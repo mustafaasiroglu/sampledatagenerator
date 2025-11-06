@@ -14,17 +14,17 @@ product_id;product_name;brand_id;category_id;unit_price;discount_price;descripti
 13;KenBook Intel i9;13;2;30000;28000;KenBook'un üst düzey dizüstü bilgisayarı, oyun ve iş için.
 14;Pegion M3;14;2;22000;20000;Pegion'un yeni nesil dizüstü bilgisayarı.
 15;Nurface Pro GTX 4070;15;2;35000;33000;Nurface'un profesyonel grafik kartlı dizüstü bilgisayarı.
-16;"ViewSonic 55"" 4K Smart TV";16;3;8000;7500;ViewSonic'in 55 inç 4K akıllı televizyonu, mükemmel görüntü kalitesi.
-17;"TXL 65"" QLED TV";17;3;12000;11000;TXL'in 65 inç QLED televizyonu, canlı renkler ve derin siyahlar.
-18;"Famsung 50"" Crystal UHD TV";18;3;7000;6500;Famsung'un 50 inç Crystal UHD televizyonu, net ve parlak görüntüler.
-19;"LG 75"" OLED TV";19;3;20000;19000;LG'nin 75 inç OLED televizyonu, üstün kontrast ve renk doğruluğu.
-20;"Pory 55"" Bravia XR TV";20;3;15000;14000;Pory'nin Bravia XR serisi televizyonu, gerçekçi görüntü deneyimi.
-21;"XPad Pro 12.9"" Wi-Fi + Cellular";21;4;15000;14000;XPad'in en yeni Pro modeli, güçlü performans ve taşınabilirlik.
-22;"Moon Tab 11"" Wi-Fi";1;4;8000;7500;Moon Tab'in kompakt ve kullanışlı tableti.
-23;"NatePad 10.5"" Wi-Fi + Cellular";22;4;10000;9500;NatePad'in çok yönlü tableti, iş ve eğlence için ideal.
-24;"Nurface Go 10"" Wi-Fi";15;4;7000;6500;Nurface'un hafif ve taşınabilir tableti.
+16;ViewSonic 55 4K Smart TV;16;3;8000;7500;ViewSonic'in 55 inç 4K akıllı televizyonu, mükemmel görüntü kalitesi.
+17;TXL 65 QLED TV;17;3;12000;11000;TXL'in 65 inç QLED televizyonu, canlı renkler ve derin siyahlar.
+18;Famsung 50 Crystal UHD TV;18;3;7000;6500;Famsung'un 50 inç Crystal UHD televizyonu, net ve parlak görüntüler.
+19;LG 75 OLED TV;19;3;20000;19000;LG'nin 75 inç OLED televizyonu, üstün kontrast ve renk doğruluğu.
+20;Pory 55 Bravia XR TV;20;3;15000;14000;Pory'nin Bravia XR serisi televizyonu, gerçekçi görüntü deneyimi.
+21;XPad Pro 12.9 Wi-Fi + Cellular;21;4;15000;14000;XPad'in en yeni Pro modeli, güçlü performans ve taşınabilirlik.
+22;Moon Tab 11 Wi-Fi;1;4;8000;7500;Moon Tab'in kompakt ve kullanışlı tableti.
+23;NatePad 10.5 Wi-Fi + Cellular;22;4;10000;9500;NatePad'in çok yönlü tableti, iş ve eğlence için ideal.
+24;Nurface Go 10 Wi-Fi;15;4;7000;6500;Nurface'un hafif ve taşınabilir tableti.
 25;Tab P11 Pro Wi-Fi + Cellular;23;4;12000;11000;Tab P11 Pro'nun yüksek performanslı tableti.
-26;"Nire HD 8"" Wi-Fi";24;4;5000;4500;Nire'nin uygun fiyatlı HD tableti.
+26;Nire HD 8 Wi-Fi;24;4;5000;4500;Nire'nin uygun fiyatlı HD tableti.
 27;KulakPods Kablosuz Noise Cancelling;25;5;2000;1800;KulakPods'un kablosuz kulaklığı, üstün ses kalitesi ve gürültü engelleme.
 28;WH-1000XM5 Bluetooth Bass Boost;26;5;2500;2300;WH-1000XM5'in kablosuz kulaklığı, derin bas ve net ses.
 29;QuietKomfort USB-C Studio;27;5;3000;2800;QuietKomfort'un profesyonel kulaklığı, stüdyo kalitesinde ses.
